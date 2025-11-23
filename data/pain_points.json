@@ -1,0 +1,4 @@
+[
+  {"reporter": "dev1","hours_lost": 5,"related_files": ["src/billing.py"],"description": "Complex state handling slows fixes"},
+  {"reporter": "dev2","hours_lost": 3,"related_files": ["src/utils.py"],"description": "Utility functions confusing"}
+]

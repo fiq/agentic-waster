@@ -1,0 +1,4 @@
+[
+  {"hash": "abc123","author": "dev1","date": "2025-11-23","files": ["src/utils.py","src/billing.py"]},
+  {"hash": "def456","author": "dev2","date": "2025-11-22","files": ["src/billing.py"]}
+]
